@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #a8d5ba;
+  --primary-dark: #7dbf9a;
+  --accent: #5ab88e;
+}
+
+body {
+  @apply bg-pastel-cream text-gray-800 antialiased;
+}
